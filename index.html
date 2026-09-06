@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="RadarSignBridge explores privacy-aware sign-language sensing with millimetre-wave radar and multimodal machine learning."
+    />
+    <meta name="theme-color" content="#07110f" />
+    <meta property="og:title" content="RadarSignBridge" />
+    <meta
+      property="og:description"
+      content="Exploring contactless, privacy-aware sign-language sensing with radar."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://radarsignbridge.github.io/" />
+    <title>RadarSignBridge — Seeing motion beyond the camera</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="RadarSignBridge home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="17" />
+          <path d="M20 20 31.5 10.5M20 7v26M7 20h26" />
+          <circle class="brand-pulse" cx="20" cy="20" r="4" />
+        </svg>
+        <span>RadarSignBridge</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Open navigation</span>
+        <span></span><span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#principles">Principles</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="https://github.com/RadarSignBridge">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Independent research initiative</p>
+          <h1>Seeing motion<br />beyond the <em>camera.</em></h1>
+          <p class="hero-intro">
+            RadarSignBridge explores how millimetre-wave radar and machine learning can
+            understand expressive human movement—without recording identifiable imagery.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#research">Explore the research</a>
+            <a class="button button-ghost" href="https://github.com/RadarSignBridge">
+              View on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="radar-stage reveal" aria-label="Abstract radar field visualisation">
+          <div class="radar-grid"></div>
+          <div class="radar-sweep"></div>
+          <div class="radar-ring ring-one"></div>
+          <div class="radar-ring ring-two"></div>
+          <div class="radar-ring ring-three"></div>
+          <div class="radar-origin"></div>
+          <span class="signal signal-a"><i></i> hand</span>
+          <span class="signal signal-b"><i></i> torso</span>
+          <span class="signal signal-c"><i></i> motion</span>
+          <p class="radar-caption">77 GHz · contactless sensing</p>
+        </div>
+
+        <p class="hero-index" aria-hidden="true">RSB / 01</p>
+      </section>
+
+      <section class="statement reveal" aria-labelledby="statement-title">
+        <p class="section-label">The idea</p>
+        <h2 id="statement-title">
+          Human movement carries language. Radar captures a different view of it.
+        </h2>
+        <p>
+          Radio reflections encode distance, velocity, and subtle motion. We investigate
+          whether those signals can support robust, privacy-aware interfaces for signed
+          communication and human activity understanding.
+        </p>
+      </section>
+
+      <section id="research" class="research-section">
+        <div class="section-heading reveal">
+          <p class="section-label">Research directions</p>
+          <h2>From reflected waves<br />to meaningful motion.</h2>
+        </div>
+
+        <div class="research-grid">
+          <article class="research-card reveal">
+            <div class="card-number">01</div>
+            <div class="card-icon wave-icon" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <h3>Radar perception</h3>
+            <p>
+              Transforming raw FMCW measurements into representations of fine-grained hand,
+              arm, and body movement.
+            </p>
+          </article>
+
+          <article class="research-card featured reveal">
+            <div class="card-number">02</div>
+            <svg class="card-icon" viewBox="0 0 80 58" aria-hidden="true">
+              <path d="M6 45c9-22 17-22 25 0s16 22 24 0 13-21 20-5" />
+              <path class="faint" d="M6 30c10-17 18-17 25 0s16 17 24 0 14-15 20-4" />
+              <circle cx="31" cy="45" r="3" />
+            </svg>
+            <h3>Motion intelligence</h3>
+            <p>
+              Learning temporal structure across gestures, transitions, and longer events—not
+              only isolated frames.
+            </p>
+          </article>
+
+          <article class="research-card reveal">
+            <div class="card-number">03</div>
+            <div class="card-icon bridge-icon" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <h3>Multimodal bridges</h3>
+            <p>
+              Connecting radar, pose, and language representations to make sensing systems
+              easier to train and understand.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="principles" class="principles-section">
+        <div class="principles-visual reveal" aria-hidden="true">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="orbit orbit-c"></div>
+          <div class="orbit-core">R</div>
+          <span class="orbit-label label-one">signal</span>
+          <span class="orbit-label label-two">motion</span>
+          <span class="orbit-label label-three">meaning</span>
+        </div>
+
+        <div class="principles-copy reveal">
+          <p class="section-label">Design principles</p>
+          <h2>Technology shaped around people.</h2>
+          <div class="principle-list">
+            <article>
+              <span>01</span>
+              <div>
+                <h3>Privacy by modality</h3>
+                <p>Radar measures reflections, not photographic appearance.</p>
+              </div>
+            </article>
+            <article>
+              <span>02</span>
+              <div>
+                <h3>Evidence over spectacle</h3>
+                <p>Measured benchmarks, reproducible experiments, and honest limitations.</p>
+              </div>
+            </article>
+            <article>
+              <span>03</span>
+              <div>
+                <h3>Built for real motion</h3>
+                <p>Continuous events, varied environments, and people—not curated snapshots.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="open-section reveal">
+        <div>
+          <p class="section-label">Open research</p>
+          <h2>This is the beginning.</h2>
+        </div>
+        <div>
+          <p>
+            RadarSignBridge is an early-stage research effort. As experiments mature, code,
+            technical notes, and results will be shared through the organisation’s repositories.
+          </p>
+          <a class="text-link" href="https://github.com/RadarSignBridge">
+            Follow the work on GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="17" />
+          <path d="M20 20 31.5 10.5M20 7v26M7 20h26" />
+          <circle class="brand-pulse" cx="20" cy="20" r="4" />
+        </svg>
+        <span>RadarSignBridge</span>
+      </a>
+      <p>Exploring signals, motion, and meaning.</p>
+      <p>© <span id="year"></span> RadarSignBridge</p>
+    </footer>
+  </body>
+</html>
