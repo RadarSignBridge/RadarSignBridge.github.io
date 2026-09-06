@@ -1,216 +1,30 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="RadarSignBridge explores privacy-aware sign-language sensing with millimetre-wave radar and multimodal machine learning."
-    />
-    <meta name="theme-color" content="#07110f" />
-    <meta property="og:title" content="RadarSignBridge" />
-    <meta
-      property="og:description"
-      content="Exploring contactless, privacy-aware sign-language sensing with radar."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://radarsignbridge.github.io/" />
-    <title>RadarSignBridge — Seeing motion beyond the camera</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="RadarSignBridge home">
-        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
-          <circle cx="20" cy="20" r="17" />
-          <path d="M20 20 31.5 10.5M20 7v26M7 20h26" />
-          <circle class="brand-pulse" cx="20" cy="20" r="4" />
-        </svg>
-        <span>RadarSignBridge</span>
-      </a>
-
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="sr-only">Open navigation</span>
-        <span></span><span></span>
-      </button>
-
-      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-        <a href="#research">Research</a>
-        <a href="#principles">Principles</a>
-        <a href="#about">About</a>
-        <a class="nav-cta" href="https://github.com/RadarSignBridge">GitHub</a>
-      </nav>
-    </header>
-
-    <main id="main">
-      <section id="top" class="hero">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span></span> Independent research initiative</p>
-          <h1>Seeing motion<br />beyond the <em>camera.</em></h1>
-          <p class="hero-intro">
-            RadarSignBridge explores how millimetre-wave radar and machine learning can
-            understand expressive human movement—without recording identifiable imagery.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#research">Explore the research</a>
-            <a class="button button-ghost" href="https://github.com/RadarSignBridge">
-              View on GitHub <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="radar-stage reveal" aria-label="Abstract radar field visualisation">
-          <div class="radar-grid"></div>
-          <div class="radar-sweep"></div>
-          <div class="radar-ring ring-one"></div>
-          <div class="radar-ring ring-two"></div>
-          <div class="radar-ring ring-three"></div>
-          <div class="radar-origin"></div>
-          <span class="signal signal-a"><i></i> hand</span>
-          <span class="signal signal-b"><i></i> torso</span>
-          <span class="signal signal-c"><i></i> motion</span>
-          <p class="radar-caption">77 GHz · contactless sensing</p>
-        </div>
-
-        <p class="hero-index" aria-hidden="true">RSB / 01</p>
-      </section>
-
-      <section class="statement reveal" aria-labelledby="statement-title">
-        <p class="section-label">The idea</p>
-        <h2 id="statement-title">
-          Human movement carries language. Radar captures a different view of it.
-        </h2>
-        <p>
-          Radio reflections encode distance, velocity, and subtle motion. We investigate
-          whether those signals can support robust, privacy-aware interfaces for signed
-          communication and human activity understanding.
-        </p>
-      </section>
-
-      <section id="research" class="research-section">
-        <div class="section-heading reveal">
-          <p class="section-label">Research directions</p>
-          <h2>From reflected waves<br />to meaningful motion.</h2>
-        </div>
-
-        <div class="research-grid">
-          <article class="research-card reveal">
-            <div class="card-number">01</div>
-            <div class="card-icon wave-icon" aria-hidden="true">
-              <span></span><span></span><span></span><span></span><span></span>
-            </div>
-            <h3>Radar perception</h3>
-            <p>
-              Transforming raw FMCW measurements into representations of fine-grained hand,
-              arm, and body movement.
-            </p>
-          </article>
-
-          <article class="research-card featured reveal">
-            <div class="card-number">02</div>
-            <svg class="card-icon" viewBox="0 0 80 58" aria-hidden="true">
-              <path d="M6 45c9-22 17-22 25 0s16 22 24 0 13-21 20-5" />
-              <path class="faint" d="M6 30c10-17 18-17 25 0s16 17 24 0 14-15 20-4" />
-              <circle cx="31" cy="45" r="3" />
-            </svg>
-            <h3>Motion intelligence</h3>
-            <p>
-              Learning temporal structure across gestures, transitions, and longer events—not
-              only isolated frames.
-            </p>
-          </article>
-
-          <article class="research-card reveal">
-            <div class="card-number">03</div>
-            <div class="card-icon bridge-icon" aria-hidden="true">
-              <i></i><i></i><i></i><i></i>
-            </div>
-            <h3>Multimodal bridges</h3>
-            <p>
-              Connecting radar, pose, and language representations to make sensing systems
-              easier to train and understand.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section id="principles" class="principles-section">
-        <div class="principles-visual reveal" aria-hidden="true">
-          <div class="orbit orbit-a"></div>
-          <div class="orbit orbit-b"></div>
-          <div class="orbit orbit-c"></div>
-          <div class="orbit-core">R</div>
-          <span class="orbit-label label-one">signal</span>
-          <span class="orbit-label label-two">motion</span>
-          <span class="orbit-label label-three">meaning</span>
-        </div>
-
-        <div class="principles-copy reveal">
-          <p class="section-label">Design principles</p>
-          <h2>Technology shaped around people.</h2>
-          <div class="principle-list">
-            <article>
-              <span>01</span>
-              <div>
-                <h3>Privacy by modality</h3>
-                <p>Radar measures reflections, not photographic appearance.</p>
-              </div>
-            </article>
-            <article>
-              <span>02</span>
-              <div>
-                <h3>Evidence over spectacle</h3>
-                <p>Measured benchmarks, reproducible experiments, and honest limitations.</p>
-              </div>
-            </article>
-            <article>
-              <span>03</span>
-              <div>
-                <h3>Built for real motion</h3>
-                <p>Continuous events, varied environments, and people—not curated snapshots.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="open-section reveal">
-        <div>
-          <p class="section-label">Open research</p>
-          <h2>This is the beginning.</h2>
-        </div>
-        <div>
-          <p>
-            RadarSignBridge is an early-stage research effort. As experiments mature, code,
-            technical notes, and results will be shared through the organisation’s repositories.
-          </p>
-          <a class="text-link" href="https://github.com/RadarSignBridge">
-            Follow the work on GitHub <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <a class="brand footer-brand" href="#top">
-        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
-          <circle cx="20" cy="20" r="17" />
-          <path d="M20 20 31.5 10.5M20 7v26M7 20h26" />
-          <circle class="brand-pulse" cx="20" cy="20" r="4" />
-        </svg>
-        <span>RadarSignBridge</span>
-      </a>
-      <p>Exploring signals, motion, and meaning.</p>
-      <p>© <span id="year"></span> RadarSignBridge</p>
-    </footer>
-  </body>
-</html>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="RADAR-SIGN-BRIDGE is an EPSRC-funded University of Southampton project exploring privacy-preserving radar technology for British Sign Language interaction.">
+  <meta name="theme-color" content="#07110f"><meta property="og:title" content="RADAR-SIGN-BRIDGE"><meta property="og:description" content="Advancing British Sign Language interpretation and inclusion through non-intrusive radar technology."><meta property="og:type" content="website"><meta property="og:url" content="https://radarsignbridge.github.io/"><meta property="og:image" content="https://radarsignbridge.github.io/assets/mmwave-signing-hero.webp">
+  <title>RADAR-SIGN-BRIDGE | University of Southampton</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="RADAR-SIGN-BRIDGE home"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 32V8h10.5c6 0 9.5 3.1 9.5 8 0 3.4-1.8 5.9-5 7.1L32 32h-7l-8.4-7.8H13V32H7Zm6-13h4.2c2.4 0 3.8-1 3.8-2.9s-1.4-2.9-3.8-2.9H13V19Z"/><circle cx="31.5" cy="8.5" r="3.5"/></svg><span>RADAR<span>-SIGN-BRIDGE</span></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Open navigation</span><i></i><i></i></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a class="active" href="index.html">Home</a><a href="project.html">Project</a><a href="team.html">Team</a><a href="publications.html">Publications</a><a class="nav-cta" href="get-involved.html">Get involved</a></nav>
+  </header>
+  <main id="main">
+    <section class="home-hero">
+      <img class="hero-image" src="assets/mmwave-signing-hero.webp" alt="Scientific visualisation of a millimetre-wave radar sensing the skeleton and hand motion of a person signing" width="1717" height="916" fetchpriority="high"><div class="hero-shade"></div>
+      <div class="hero-content reveal"><p class="eyebrow"><span></span> EPSRC-funded research · University of Southampton</p><h1>Can smart devices respond to <em>British Sign Language?</em></h1><p>Advancing BSL interpretation and inclusion through non-intrusive, privacy-preserving radar technology.</p><div class="hero-actions"><a class="button button-primary" href="get-involved.html">Share your views</a><a class="button button-ghost" href="project.html">Explore the project <span aria-hidden="true">→</span></a></div></div>
+      <div class="hero-data" aria-hidden="true"><span>77 GHz</span><span>FMCW sensing</span><span>No video image</span></div>
+    </section>
+    <section class="intro-section light-section"><div class="section-kicker reveal"><span>Overview</span><span>01</span></div><div class="intro-grid reveal"><h2>A more inclusive route to smart-device interaction.</h2><div><p class="lead">Many smart technologies are designed around voice. But voice-first systems do not naturally support people who communicate using British Sign Language.</p><p>RADAR-SIGN-BRIDGE is developing radar technology so future smart devices could respond to BSL, not only spoken commands. Radar can sense signing movement patterns without recording normal video images, opening a more private and accessible direction for interaction.</p><a class="text-link" href="project.html">Read the project overview <span aria-hidden="true">↗</span></a></div></div></section>
+    <section class="work-section" id="workstreams"><div class="section-header reveal"><div><p class="section-label">What we are developing</p><h2>Four connected workstreams.</h2></div><p>From creating radar signals to connecting them with language and useful smart-device actions.</p></div><div class="card-grid four-up"><article class="number-card reveal"><span>01</span><div class="mini-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><h3>Radar sign-language simulation</h3><p>Developing LinguaRadar to generate radar representations of BSL signing motion.</p></article><article class="number-card accent-card reveal"><span>02</span><div class="dot-field" aria-hidden="true"></div><h3>Synthetic radar datasets</h3><p>Exploring how existing BSL video and motion resources can address radar-data scarcity.</p></article><article class="number-card reveal"><span>03</span><div class="signal-path" aria-hidden="true"></div><h3>Radar-to-language modelling</h3><p>Connecting changing radar signals with signs, glosses, phrases, and English commands.</p></article><article class="number-card reveal"><span>04</span><div class="device-glyph" aria-hidden="true"><i></i></div><h3>Smart-device interaction</h3><p>Testing how future devices could respond safely and usefully to BSL-based commands.</p></article></div></section>
+    <section class="difference-section"><div class="difference-visual reveal" aria-hidden="true"><div class="sensor-box">mmWave</div><div class="beam"></div><div class="person-glyph"><i></i><i></i><i></i><i></i><i></i></div></div><div class="difference-copy reveal"><p class="section-label">Why radar?</p><h2>Movement patterns, not photographic images.</h2><p>Radar uses radio waves to measure reflections from hands, arms, and the body. Unlike a normal camera, it does not record a conventional visual image or video of the person.</p><ul class="tick-list"><li>Contactless sensing</li><li>Works without visible-light imagery</li><li>Captures distance, velocity, and motion over time</li><li>A promising direction for privacy-aware interaction</li></ul><a class="text-link light-link" href="project.html#approach">Understand the approach <span aria-hidden="true">→</span></a></div></section>
+    <section class="vision-section light-section"><div class="section-kicker reveal"><span>Our vision</span><span>02</span></div><div class="vision-heading reveal"><h2>BSL interaction for everyday technology.</h2><p>Early use cases could include lighting, heating, media, communication, reminders, doorbell alerts, and calls for help. The priorities should be shaped with Deaf and BSL communities.</p></div><div class="use-case-row reveal" aria-label="Potential smart-device uses"><span>Lights</span><span>Heating</span><span>Media</span><span>Messages</span><span>Reminders</span><span>Safety</span></div></section>
+    <section class="community-banner"><div class="reveal"><p class="section-label">With the community</p><h2>Shaped with Deaf and BSL communities, not only for them.</h2></div><div class="reveal"><p>Your experience can help decide which commands matter, what safeguards are needed, and how a system should behave when it is unsure.</p><div class="hero-actions"><a class="button button-dark" href="get-involved.html">Share your views</a><a class="button button-line-dark" href="mailto:s.vishwakarma@soton.ac.uk?subject=RADAR-SIGN-BRIDGE%20workshop%20interest">Join future workshops</a></div></div></section>
+  </main>
+  <footer class="site-footer"><div><a class="brand footer-brand" href="index.html"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 32V8h10.5c6 0 9.5 3.1 9.5 8 0 3.4-1.8 5.9-5 7.1L32 32h-7l-8.4-7.8H13V32H7Zm6-13h4.2c2.4 0 3.8-1 3.8-2.9s-1.4-2.9-3.8-2.9H13V19Z"/><circle cx="31.5" cy="8.5" r="3.5"/></svg><span>RADAR<span>-SIGN-BRIDGE</span></span></a><p>Advancing BSL inclusion through non-intrusive radar technology.</p></div><div><h3>Navigate</h3><a href="project.html">Project</a><a href="team.html">Team</a><a href="publications.html">Publications</a><a href="get-involved.html">Get involved</a></div><div><h3>Contact</h3><a href="mailto:s.vishwakarma@soton.ac.uk">s.vishwakarma@soton.ac.uk</a><a href="https://www.ecs.soton.ac.uk/">School of Electronics and Computer Science</a><a href="https://www.southampton.ac.uk/">University of Southampton, UK</a></div><p class="footer-bottom">EPSRC-funded research · © <span id="year"></span> University of Southampton</p></footer>
+</body></html>
