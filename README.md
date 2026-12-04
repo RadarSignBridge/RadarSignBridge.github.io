@@ -26,7 +26,7 @@ Then open <http://localhost:8000>.
 
 ## Repositories
 
-The **Repositories** section loads every public repository in the organisation from the GitHub API, so a new public repo appears automatically, newest first, with its description, language, topics and last update. This website's own repo is hidden through `projects.json`.
+The **Repositories** section loads every public repository in the organisation from the GitHub API, so a new public repo appears automatically, newest first, with its description, language, topics and last update. This website's own repo and the `.github` profile repo are hidden through `projects.json`.
 
 Use `projects.json` to control the list. Repos named there come first, in file order, and any field you set overrides the value from GitHub. `"hidden": true` leaves a repo out. If the GitHub API cannot be reached, only the repos in `projects.json` are shown.
 

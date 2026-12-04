@@ -2,5 +2,9 @@
   {
     "name": "RadarSignBridge.github.io",
     "hidden": true
+  },
+  {
+    "name": ".github",
+    "hidden": true
   }
 ]
